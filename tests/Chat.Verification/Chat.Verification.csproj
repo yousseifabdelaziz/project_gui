@@ -1,0 +1,22 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net8.0-windows</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+    <UseWindowsForms>true</UseWindowsForms>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\..\src\Chat.Core\Chat.Core.csproj" />
+    <ProjectReference Include="..\..\src\Chat.Gui\Chat.Gui.csproj" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <!-- Build the executables even when only the verification app is run. -->
+    <ProjectReference Include="..\..\src\Chat.Server\Chat.Server.csproj" ReferenceOutputAssembly="false" />
+    <ProjectReference Include="..\..\src\Chat.Cli\Chat.Cli.csproj" ReferenceOutputAssembly="false" />
+  </ItemGroup>
+
+</Project>

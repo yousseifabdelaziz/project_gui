@@ -1,0 +1,18 @@
+# Build output
+bin/
+obj/
+.vs/
+dist/
+
+# Runtime data
+spool/
+downloads/
+*.part
+
+# Python reference
+__pycache__/
+*.pyc
+
+# IDE/user settings
+*.user
+*.suo
